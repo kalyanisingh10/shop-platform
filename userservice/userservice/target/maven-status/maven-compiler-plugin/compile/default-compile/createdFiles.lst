@@ -1,0 +1,11 @@
+com\shop\app\userservice\repository\UsersRepository.class
+com\shop\app\userservice\config\SecurityConfig.class
+com\shop\app\userservice\controller\UserController.class
+com\shop\app\userservice\dto\UserResponse.class
+com\shop\app\userservice\dto\RegisterRequest.class
+com\shop\app\userservice\exception\GlobalExceptionHandler.class
+com\shop\app\userservice\exception\UserNotFoundException.class
+com\shop\app\userservice\UserserviceApplication.class
+com\shop\app\userservice\exception\EmailAlreadyExistException.class
+com\shop\app\userservice\entity\User.class
+com\shop\app\userservice\service\UserService.class
